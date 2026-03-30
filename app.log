@@ -1,0 +1,7 @@
+2026-03-26 11:15:07 ERROR [AuthService] Failed to authenticate user: invalid token for user_id=4821
+2026-03-26 11:23:07 ERROR [DatabasePool] Connection timeout after 30s: max pool size (20) reached
+2026-03-26 11:32:07 ERROR [PaymentGateway] Transaction failed: upstream returned HTTP 503 for order_id=ORD-99212
+2026-03-26 11:41:07 ERROR [FileStorage] Unable to write to /var/data/uploads: disk quota exceeded
+2026-03-26 11:49:07 ERROR [AuthService] Failed to authenticate user: expired session for user_id=7733
+2026-03-26 11:56:07 ERROR [NotificationService] Failed to send email: SMTP connection refused at mail.internal:587
+2026-03-26 12:04:07 ERROR [APIHandler] Unhandled exception in /api/v2/orders: NullPointerException at OrderService.java:142

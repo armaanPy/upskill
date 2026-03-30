@@ -1,0 +1,10 @@
+2026-03-26T03:56:46.419Z [DEBUG] [notification-service] [tid-94155] Retry attempt 88878 for upstream call
+2026-03-26T03:56:46.631Z [WARN ] [scheduler] [tid-90991] Lease expiry in 23119s for partition 8414
+2026-03-26T03:56:48.044Z [DEBUG] [user-service] [tid-40043] Deserialized payload in 26842us
+2026-03-26T03:56:49.190Z [WARN ] [metrics-collector] [tid-38692] Lease expiry in 52546s for partition 62321
+2026-03-26T03:56:53.503Z [WARN ] [cdn-edge] [tid-81370] Request timeout approaching: 62360ms elapsed
+2026-03-26T03:56:53.899Z [DEBUG] [notification-service] [tid-84951] Connection pool stats: active=88934 idle=45666
+2026-03-26T03:56:57.524Z [INFO ] [queue-worker] [tid-24509] Connection established to downstream service
+2026-03-26T03:56:57.684Z [DEBUG] [auth-service] [tid-49185] Heap snapshot: 54577 objects tracked
+2026-03-26T03:57:00.177Z [DEBUG] [user-service] [tid-82412] Token validation: claims=46464 exp=70553
+2026-03-26T03:57:03.594Z [INFO ] [metrics-collector] [tid-27655] Worker 83145 picked up job from queue

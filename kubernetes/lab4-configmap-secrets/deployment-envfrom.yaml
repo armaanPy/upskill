@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: app-envfrom
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: myapp2
+  template:
+    metadata:
+      labels:
+        app: myapp2
+    spec:
+      containers:
+      - name: myapp
+        image: nginx:1.25
+        envFrom:
+        - configMapRef:
+            name: app-config     # loads ALL keys as env vars
+        - secretRef:
+            name: app-secret     # loads ALL secret keys as env vars

@@ -1,0 +1,129 @@
+2025-03-25 07:59:58 INFO system_monitor System boot sequence initiated
+2025-03-25 07:59:59 INFO system_monitor Loading configuration from /opt/trading/config/
+2025-03-25 08:00:00 INFO market_data_feed Starting connection to exchange gateway
+2025-03-25 08:00:01 INFO market_data_feed Connected to exchange gateway on port 9100
+2025-03-25 08:00:01 DEBUG market_data_feed Subscribed to 1452 instruments
+2025-03-25 08:00:02 INFO order_router Initialising order routing engine
+2025-03-25 08:00:03 INFO order_router Order routing engine ready
+2025-03-25 08:00:03 INFO risk_manager Risk limits loaded for desk EQTY-03
+2025-03-25 08:00:04 INFO strategy_engine Loading strategy config from /opt/trading/config/strat_v42.yaml
+2025-03-25 08:00:05 INFO strategy_engine Strategy engine initialised — mode: LIVE
+2025-03-25 08:00:06 INFO position_manager Loading overnight positions from database
+2025-03-25 08:00:07 INFO position_manager 342 positions loaded across 18 accounts
+2025-03-25 08:00:08 INFO market_data_feed Heartbeat OK — latency 2ms
+2025-03-25 08:01:12 INFO market_data_feed Heartbeat OK — latency 3ms
+2025-03-25 08:02:14 INFO market_data_feed Heartbeat OK — latency 2ms
+2025-03-25 08:03:15 INFO market_data_feed Heartbeat OK — latency 2ms
+2025-03-25 08:04:11 WARN market_data_feed Heartbeat latency elevated — 85ms
+2025-03-25 08:04:45 WARN market_data_feed Heartbeat latency elevated — 120ms
+2025-03-25 08:05:01 ERROR market_data_feed Heartbeat timeout — no response in 5000ms
+2025-03-25 08:05:02 ERROR market_data_feed Connection lost to exchange gateway on port 9100
+2025-03-25 08:05:02 WARN risk_manager Stale market data detected for 1452 instruments
+2025-03-25 08:05:03 WARN strategy_engine Halting strategy — market data stale
+2025-03-25 08:05:03 ERROR order_router Rejecting new orders — market data stale
+2025-03-25 08:05:10 INFO market_data_feed Attempting reconnection (1/5) to exchange gateway
+2025-03-25 08:05:15 ERROR market_data_feed Reconnection failed — connection refused
+2025-03-25 08:05:25 INFO market_data_feed Attempting reconnection (2/5) to exchange gateway
+2025-03-25 08:05:30 ERROR market_data_feed Reconnection failed — connection refused
+2025-03-25 08:05:40 INFO market_data_feed Attempting reconnection (3/5) to exchange gateway
+2025-03-25 08:05:45 ERROR market_data_feed Reconnection failed — timeout
+2025-03-25 08:05:55 INFO market_data_feed Attempting reconnection (4/5) to exchange gateway
+2025-03-25 08:06:01 INFO market_data_feed Reconnected to exchange gateway on port 9100
+2025-03-25 08:06:02 INFO market_data_feed Resubscribed to 1452 instruments
+2025-03-25 08:06:03 INFO risk_manager Market data restored — resuming risk checks
+2025-03-25 08:06:03 INFO strategy_engine Resuming strategy — market data live
+2025-03-25 08:06:04 INFO order_router Order routing restored
+2025-03-25 08:07:15 INFO market_data_feed Heartbeat OK — latency 3ms
+2025-03-25 08:08:12 INFO market_data_feed Heartbeat OK — latency 2ms
+2025-03-25 08:10:00 INFO position_manager Position sync complete — 342 positions verified
+2025-03-25 08:15:00 WARN order_router Order latency elevated — 45ms for AAPL
+2025-03-25 08:15:01 WARN order_router Order latency elevated — 52ms for MSFT
+2025-03-25 08:15:02 WARN order_router Order latency elevated — 61ms for GOOGL
+2025-03-25 08:15:03 WARN order_router Order latency elevated — 48ms for TSLA
+2025-03-25 08:15:10 INFO order_router Latency recovered — 4ms average
+2025-03-25 08:15:33 WARN risk_manager Position limit 80% reached for AAPL on desk EQTY-03
+2025-03-25 08:20:00 ERROR position_manager Failed to sync position for account AC-0042 — database timeout
+2025-03-25 08:20:01 ERROR position_manager Failed to sync position for account AC-0117 — database timeout
+2025-03-25 08:20:02 ERROR position_manager Failed to sync position for account AC-0203 — database timeout
+2025-03-25 08:20:03 WARN position_manager Database connection pool exhausted — 0 available
+2025-03-25 08:20:10 INFO position_manager Reconnected to database — pool restored
+2025-03-25 08:20:11 INFO position_manager Retrying failed syncs
+2025-03-25 08:20:15 INFO position_manager Position sync recovered for AC-0042
+2025-03-25 08:20:16 ERROR position_manager Position sync failed permanently for AC-0117 — data conflict
+2025-03-25 08:20:17 INFO position_manager Position sync recovered for AC-0203
+2025-03-25 08:22:10 WARN risk_manager Position limit 80% reached for TSLA on desk EQTY-03
+2025-03-25 08:25:00 INFO strategy_engine Signal generated — BUY AAPL 500 @ 178.42
+2025-03-25 08:25:01 INFO order_router Order submitted — BUY AAPL 500 @ 178.42
+2025-03-25 08:25:02 INFO order_router Order filled — BUY AAPL 500 @ 178.41
+2025-03-25 08:25:03 INFO position_manager Position updated — AAPL +500 on AC-0001
+2025-03-25 08:30:00 ERROR risk_manager Position limit BREACHED for AAPL on desk EQTY-03 — blocking new orders
+2025-03-25 08:30:01 ERROR order_router Order rejected — risk limit breached for AAPL
+2025-03-25 08:30:01 ERROR order_router Order rejected — risk limit breached for AAPL
+2025-03-25 08:30:02 ERROR order_router Order rejected — risk limit breached for AAPL
+2025-03-25 08:30:03 ERROR order_router Order rejected — risk limit breached for AAPL
+2025-03-25 08:30:04 ERROR order_router Order rejected — risk limit breached for AAPL
+2025-03-25 08:30:05 WARN strategy_engine Risk limit blocking orders for AAPL — pausing signal generation
+2025-03-25 08:35:00 INFO order_router Processing cancel request — ORD-88421
+2025-03-25 08:35:01 ERROR order_router Cancel rejected by exchange — ORD-88421 already filled
+2025-03-25 08:35:02 WARN order_router Stale cancel request for ORD-88421
+2025-03-25 08:40:00 ERROR strategy_engine Strategy parameter out of bounds — vol_scale=12.4 exceeds max 10.0
+2025-03-25 08:40:01 WARN strategy_engine Clamping vol_scale to 10.0 — manual review recommended
+2025-03-25 08:45:00 INFO risk_manager Position limit cleared for AAPL on desk EQTY-03
+2025-03-25 08:45:01 INFO order_router Order routing restored for AAPL
+2025-03-25 08:45:02 INFO strategy_engine Resuming signal generation for AAPL
+2025-03-25 08:50:00 INFO market_data_feed Heartbeat OK — latency 2ms
+2025-03-25 08:55:00 INFO market_data_feed Heartbeat OK — latency 2ms
+2025-03-25 09:00:00 INFO market_data_feed Heartbeat OK — latency 3ms
+2025-03-25 09:00:12 INFO system_monitor Hourly health check — all systems nominal
+2025-03-25 09:00:12 INFO system_monitor CPU: 34% | MEM: 61% | DISK: 72%
+2025-03-25 09:05:00 INFO strategy_engine Signal generated — SELL TSLA 200 @ 245.10
+2025-03-25 09:05:01 INFO order_router Order submitted — SELL TSLA 200 @ 245.10
+2025-03-25 09:05:02 WARN order_router Partial fill — SELL TSLA 120/200 @ 245.08
+2025-03-25 09:05:05 INFO order_router Remaining filled — SELL TSLA 80/200 @ 245.06
+2025-03-25 09:10:00 ERROR market_data_feed Stale quote detected for NVDA — last update 30s ago
+2025-03-25 09:10:01 WARN strategy_engine Excluding NVDA from signal generation — stale data
+2025-03-25 09:10:05 INFO market_data_feed NVDA quote refreshed — resuming normal feed
+2025-03-25 09:15:44 WARN market_data_feed Slow tick processing — queue depth 5200
+2025-03-25 09:15:45 WARN market_data_feed Slow tick processing — queue depth 8100
+2025-03-25 09:15:46 ERROR market_data_feed Tick queue overflow — dropping ticks
+2025-03-25 09:15:47 ERROR strategy_engine Stale pricing detected — pausing strategy
+2025-03-25 09:15:50 INFO market_data_feed Queue depth recovering — 3200
+2025-03-25 09:15:55 INFO market_data_feed Queue depth normal — 150
+2025-03-25 09:15:56 INFO strategy_engine Pricing restored — resuming strategy
+2025-03-25 09:20:00 ERROR position_manager Position mismatch detected — expected 500 AAPL, found 480 on AC-0001
+2025-03-25 09:20:01 WARN position_manager Triggering reconciliation for AC-0001
+2025-03-25 09:20:10 INFO position_manager Reconciliation complete — adjusted to 480 AAPL on AC-0001
+2025-03-25 09:25:00 WARN risk_manager Aggregate desk exposure approaching limit — 87% of max
+2025-03-25 09:25:01 INFO risk_manager Notifying desk head — exposure warning
+2025-03-25 09:30:00 INFO system_monitor Scheduled health check — all systems nominal
+2025-03-25 09:30:00 INFO system_monitor CPU: 41% | MEM: 68% | DISK: 74%
+2025-03-25 09:35:00 ERROR order_router Connection to exchange B lost — failover to backup
+2025-03-25 09:35:01 WARN order_router Rerouting orders via exchange C — increased latency expected
+2025-03-25 09:35:05 INFO order_router Failover complete — routing via exchange C
+2025-03-25 09:40:00 INFO strategy_engine Signal generated — BUY MSFT 300 @ 420.15
+2025-03-25 09:40:01 INFO order_router Order submitted — BUY MSFT 300 @ 420.15
+2025-03-25 09:40:02 INFO order_router Order filled — BUY MSFT 300 @ 420.14
+2025-03-25 09:45:00 ERROR risk_manager Margin call warning for account AC-0042 — maintenance margin 95%
+2025-03-25 09:45:01 WARN risk_manager Restricting new positions for AC-0042
+2025-03-25 09:50:00 ERROR position_manager End-of-period PnL calculation failed — missing price for BOND-2Y
+2025-03-25 09:50:01 WARN position_manager Using last known price for BOND-2Y — PnL may be approximate
+2025-03-25 09:55:00 INFO market_data_feed Heartbeat OK — latency 2ms
+2025-03-25 10:00:00 INFO system_monitor Scheduled health check
+2025-03-25 10:00:01 WARN system_monitor DISK usage elevated — 88%
+2025-03-25 10:00:02 INFO system_monitor CPU: 38% | MEM: 65%
+2025-03-25 10:05:00 ERROR market_data_feed Malformed packet received from exchange gateway — discarding
+2025-03-25 10:05:01 WARN market_data_feed Packet error rate elevated — 0.3%
+2025-03-25 10:10:00 INFO order_router Daily order count: 14,328
+2025-03-25 10:10:01 INFO order_router Fill rate: 98.7%
+2025-03-25 10:15:00 ERROR order_router Order timeout — no acknowledgement from exchange for ORD-91002 in 5000ms
+2025-03-25 10:15:01 ERROR order_router Order timeout — no acknowledgement from exchange for ORD-91003 in 5000ms
+2025-03-25 10:15:02 WARN order_router Exchange response times degraded — monitoring
+2025-03-25 10:15:10 INFO order_router Exchange response times recovered
+2025-03-25 10:20:00 ERROR strategy_engine Backtest divergence detected — live PnL deviates from model by 2.3%
+2025-03-25 10:20:01 WARN strategy_engine Flagging for quant review — deviation exceeds 2% threshold
+2025-03-25 10:25:00 INFO position_manager Position sync complete — 358 positions verified
+2025-03-25 10:30:00 INFO system_monitor Scheduled health check
+2025-03-25 10:30:01 ERROR system_monitor DISK usage critical — 95%
+2025-03-25 10:30:02 WARN system_monitor Initiating log rotation for /var/log/trading/
+2025-03-25 10:30:10 INFO system_monitor Log rotation complete — freed 12GB
+2025-03-25 10:30:11 INFO system_monitor DISK usage — 71%

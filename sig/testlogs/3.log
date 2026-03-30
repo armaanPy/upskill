@@ -1,0 +1,250 @@
+2026-03-25T08:09:40.155Z [FATAL] [payment-service] [tid-48858] Certificate chain validation failed: untrusted root
+2026-03-25T08:09:44.369Z [DEBUG] [scheduler] [tid-11977] Parsed request body: 24636 bytes
+2026-03-25T08:09:44.537Z [INFO ] [api-gateway] [tid-99445] Connection established to downstream service
+2026-03-25T08:09:45.800Z [DEBUG] [user-service] [tid-58433] Entering handler for /api/v2/users
+2026-03-25T08:09:47.919Z [DEBUG] [api-gateway] [tid-14059] Deserialized payload in 98674us
+2026-03-25T08:09:50.188Z [WARN ] [cache-layer] [tid-87256] Request timeout approaching: 9906ms elapsed
+2026-03-25T08:09:53.224Z [ERROR] [user-service] [tid-41247] DNS resolution failed for 27137
+2026-03-25T08:09:58.011Z [WARN ] [api-gateway] [tid-53192] Deprecated API version called by client 75847
+2026-03-25T08:09:58.060Z [INFO ] [cache-layer] [tid-69956] Request processed successfully
+2026-03-25T08:09:58.399Z [WARN ] [cache-layer] [tid-25394] Request timeout approaching: 99787ms elapsed
+2026-03-25T08:10:03.134Z [DEBUG] [db-proxy] [tid-52272] Token validation: claims=92365 exp=86328
+2026-03-25T08:10:03.487Z [INFO ] [db-proxy] [tid-84725] Request processed successfully
+2026-03-25T08:10:03.574Z [ERROR] [scheduler] [tid-49180] Authentication token expired for user 96568
+2026-03-25T08:10:08.306Z [INFO ] [notification-service] [tid-83021] User 85073 logged in successfully
+2026-03-25T08:10:09.044Z [DEBUG] [scheduler] [tid-39021] Connection pool stats: active=79901 idle=37153
+2026-03-25T08:10:13.066Z [DEBUG] [notification-service] [tid-29907] Token validation: claims=18303 exp=30708
+2026-03-25T08:10:14.761Z [INFO ] [payment-service] [tid-36513] Configuration reloaded
+2026-03-25T08:10:16.834Z [INFO ] [auth-service] [tid-30676] Metrics flushed to aggregator
+2026-03-25T08:10:20.637Z [DEBUG] [notification-service] [tid-60801] Retry attempt 42119 for upstream call
+2026-03-25T08:10:21.447Z [WARN ] [api-gateway] [tid-98330] Disk usage at 47840% on volume /data
+2026-03-25T08:10:26.339Z [DEBUG] [payment-service] [tid-70164] Route matched: GET /api/v1/orders/84483
+2026-03-25T08:10:30.462Z [INFO ] [scheduler] [tid-61748] Configuration reloaded
+2026-03-25T08:10:32.200Z [INFO ] [scheduler] [tid-64268] Health check passed
+2026-03-25T08:10:32.864Z [INFO ] [user-service] [tid-51654] Batch job completed: 23553 records processed
+2026-03-25T08:10:36.613Z [WARN ] [cache-layer] [tid-64177] Retry budget exhausted, circuit breaker open
+2026-03-25T08:10:37.121Z [INFO ] [api-gateway] [tid-23583] Health check passed
+2026-03-25T08:10:37.387Z [ERROR] [cache-layer] [tid-50388] DNS resolution failed for 14424
+2026-03-25T08:10:39.693Z [WARN ] [db-proxy] [tid-58780] Connection pool nearing capacity: 13981/100
+2026-03-25T08:10:41.676Z [INFO ] [scheduler] [tid-52556] Request processed successfully
+2026-03-25T08:10:42.942Z [ERROR] [payment-service] [tid-14616] Failed to connect to database: connection refused
+2026-03-25T08:10:45.650Z [WARN ] [auth-service] [tid-90295] Slow query detected: 97955ms exceeded threshold
+2026-03-25T08:10:48.828Z [WARN ] [user-service] [tid-33202] Retry budget exhausted, circuit breaker open
+2026-03-25T08:10:49.768Z [INFO ] [notification-service] [tid-95918] Health check passed
+2026-03-25T08:10:54.302Z [DEBUG] [user-service] [tid-51907] Route matched: GET /api/v1/orders/78124
+2026-03-25T08:10:57.398Z [DEBUG] [api-gateway] [tid-15177] Retry attempt 16910 for upstream call
+2026-03-25T08:10:58.257Z [INFO ] [user-service] [tid-10854] Connection established to downstream service
+2026-03-25T08:10:58.827Z [WARN ] [user-service] [tid-42628] Stale cache entry detected for key 70522
+2026-03-25T08:11:00.799Z [INFO ] [auth-service] [tid-76588] Health check passed
+2026-03-25T08:11:02.075Z [FATAL] [auth-service] [tid-45526] Segmentation fault in native module
+2026-03-25T08:11:02.302Z [ERROR] [cache-layer] [tid-60415] Out of memory: heap allocation failed (61520 bytes requested)
+2026-03-25T08:11:05.153Z [DEBUG] [scheduler] [tid-86313] Entering handler for /api/v2/users
+2026-03-25T08:11:09.157Z [INFO ] [db-proxy] [tid-93060] Metrics flushed to aggregator
+2026-03-25T08:11:10.878Z [WARN ] [cache-layer] [tid-67503] Disk usage at 61337% on volume /data
+2026-03-25T08:11:15.661Z [ERROR] [api-gateway] [tid-28007] Transaction rollback: deadlock detected
+2026-03-25T08:11:19.973Z [DEBUG] [auth-service] [tid-24917] Entering handler for /api/v2/users
+2026-03-25T08:11:23.405Z [INFO ] [notification-service] [tid-78508] Metrics flushed to aggregator
+2026-03-25T08:11:27.646Z [ERROR] [user-service] [tid-45791] Null pointer exception in UserController.getProfile
+2026-03-25T08:11:29.639Z [INFO ] [user-service] [tid-93777] Batch job completed: 81079 records processed
+2026-03-25T08:11:32.376Z [INFO ] [user-service] [tid-80614] Metrics flushed to aggregator
+2026-03-25T08:11:32.424Z [INFO ] [cache-layer] [tid-69665] Configuration reloaded
+2026-03-25T08:11:34.042Z [DEBUG] [db-proxy] [tid-19598] Query execution time: 72049ms
+2026-03-25T08:11:35.346Z [ERROR] [payment-service] [tid-23171] Authentication token expired for user 89656
+2026-03-25T08:11:36.686Z [INFO ] [user-service] [tid-15029] Request processed successfully
+2026-03-25T08:11:40.955Z [DEBUG] [notification-service] [tid-61518] Token validation: claims=92653 exp=18087
+2026-03-25T08:11:41.720Z [INFO ] [db-proxy] [tid-91680] Batch job completed: 3983 records processed
+2026-03-25T08:11:42.915Z [INFO ] [notification-service] [tid-11515] Service started on port 89198
+2026-03-25T08:11:44.406Z [INFO ] [user-service] [tid-91609] Cache hit for key session_43644
+2026-03-25T08:11:46.249Z [WARN ] [notification-service] [tid-98118] Slow query detected: 62144ms exceeded threshold
+2026-03-25T08:11:49.826Z [INFO ] [api-gateway] [tid-76510] Request processed successfully
+2026-03-25T08:11:53.493Z [INFO ] [scheduler] [tid-43728] Service started on port 96724
+2026-03-25T08:11:55.175Z [DEBUG] [auth-service] [tid-33601] Query execution time: 43957ms
+2026-03-25T08:11:57.736Z [INFO ] [api-gateway] [tid-15829] Cache hit for key session_8172
+2026-03-25T08:11:59.971Z [FATAL] [payment-service] [tid-39457] Unrecoverable error: data corruption detected in block 92388
+2026-03-25T08:12:01.393Z [WARN ] [db-proxy] [tid-56309] Request timeout approaching: 47587ms elapsed
+2026-03-25T08:12:02.253Z [INFO ] [user-service] [tid-46073] Metrics flushed to aggregator
+2026-03-25T08:12:03.426Z [WARN ] [payment-service] [tid-94404] Request timeout approaching: 24540ms elapsed
+2026-03-25T08:12:05.438Z [WARN ] [db-proxy] [tid-80381] Rate limit threshold approaching for tenant 21918
+2026-03-25T08:12:08.206Z [WARN ] [api-gateway] [tid-62743] Disk usage at 20656% on volume /data
+2026-03-25T08:12:12.046Z [INFO ] [payment-service] [tid-70903] Metrics flushed to aggregator
+2026-03-25T08:12:12.883Z [DEBUG] [notification-service] [tid-35098] Route matched: GET /api/v1/orders/97981
+2026-03-25T08:12:13.694Z [DEBUG] [scheduler] [tid-43069] Entering handler for /api/v2/users
+2026-03-25T08:12:15.047Z [INFO ] [api-gateway] [tid-59528] Configuration reloaded
+2026-03-25T08:12:16.905Z [INFO ] [user-service] [tid-92976] Connection established to downstream service
+2026-03-25T08:12:18.489Z [DEBUG] [auth-service] [tid-83802] Connection pool stats: active=89746 idle=89089
+2026-03-25T08:12:20.937Z [INFO ] [scheduler] [tid-43848] Health check passed
+2026-03-25T08:12:25.401Z [INFO ] [db-proxy] [tid-23528] Connection established to downstream service
+2026-03-25T08:12:29.515Z [WARN ] [cache-layer] [tid-86752] Stale cache entry detected for key 12925
+2026-03-25T08:12:34.320Z [WARN ] [api-gateway] [tid-89643] Rate limit threshold approaching for tenant 31091
+2026-03-25T08:12:38.664Z [DEBUG] [auth-service] [tid-14730] Query execution time: 59432ms
+2026-03-25T08:12:43.594Z [INFO ] [user-service] [tid-35488] User 47909 logged in successfully
+2026-03-25T08:12:47.350Z [INFO ] [payment-service] [tid-63662] User 71284 logged in successfully
+2026-03-25T08:12:48.539Z [INFO ] [db-proxy] [tid-79003] Metrics flushed to aggregator
+2026-03-25T08:12:50.323Z [INFO ] [user-service] [tid-14859] Request processed successfully
+2026-03-25T08:12:50.424Z [INFO ] [auth-service] [tid-51277] Metrics flushed to aggregator
+2026-03-25T08:12:51.357Z [INFO ] [api-gateway] [tid-81497] Service started on port 68310
+2026-03-25T08:12:53.920Z [INFO ] [scheduler] [tid-34070] Service started on port 79306
+2026-03-25T08:12:55.261Z [WARN ] [user-service] [tid-93151] Slow query detected: 2542ms exceeded threshold
+2026-03-25T08:12:56.093Z [INFO ] [auth-service] [tid-92831] TLS certificate valid for 96272 more days
+2026-03-25T08:12:56.600Z [INFO ] [scheduler] [tid-29713] Connection established to downstream service
+2026-03-25T08:12:57.026Z [INFO ] [scheduler] [tid-30896] Metrics flushed to aggregator
+2026-03-25T08:12:59.426Z [INFO ] [db-proxy] [tid-26305] Metrics flushed to aggregator
+2026-03-25T08:13:01.394Z [ERROR] [scheduler] [tid-11189] Transaction rollback: deadlock detected
+2026-03-25T08:13:05.446Z [WARN ] [cache-layer] [tid-12834] Disk usage at 97072% on volume /data
+2026-03-25T08:13:07.047Z [INFO ] [user-service] [tid-97037] Cache hit for key session_85584
+2026-03-25T08:13:11.594Z [DEBUG] [scheduler] [tid-89873] Deserialized payload in 98504us
+2026-03-25T08:13:12.602Z [DEBUG] [payment-service] [tid-23509] Route matched: GET /api/v1/orders/58560
+2026-03-25T08:13:14.682Z [INFO ] [scheduler] [tid-52413] Batch job completed: 4709 records processed
+2026-03-25T08:13:17.087Z [WARN ] [db-proxy] [tid-62645] Disk usage at 14007% on volume /data
+2026-03-25T08:13:20.721Z [WARN ] [user-service] [tid-27818] Stale cache entry detected for key 69223
+2026-03-25T08:13:21.520Z [DEBUG] [payment-service] [tid-82820] Query execution time: 44408ms
+2026-03-25T08:13:23.927Z [ERROR] [auth-service] [tid-47082] Failed to connect to database: connection refused
+2026-03-25T08:13:25.586Z [DEBUG] [user-service] [tid-50444] Parsed request body: 18256 bytes
+2026-03-25T08:13:28.333Z [DEBUG] [cache-layer] [tid-60785] Connection pool stats: active=94640 idle=8025
+2026-03-25T08:13:33.305Z [DEBUG] [api-gateway] [tid-58855] Parsed request body: 97037 bytes
+2026-03-25T08:13:34.991Z [INFO ] [cache-layer] [tid-64404] TLS certificate valid for 97584 more days
+2026-03-25T08:13:35.026Z [DEBUG] [cache-layer] [tid-89418] Deserialized payload in 67954us
+2026-03-25T08:13:38.638Z [INFO ] [notification-service] [tid-56881] Health check passed
+2026-03-25T08:13:41.692Z [FATAL] [payment-service] [tid-87134] Segmentation fault in native module
+2026-03-25T08:13:45.956Z [INFO ] [cache-layer] [tid-58687] Health check passed
+2026-03-25T08:13:46.003Z [INFO ] [auth-service] [tid-89294] Service started on port 63678
+2026-03-25T08:13:48.474Z [INFO ] [auth-service] [tid-71860] Batch job completed: 29239 records processed
+2026-03-25T08:13:49.930Z [WARN ] [payment-service] [tid-86756] Retry budget exhausted, circuit breaker open
+2026-03-25T08:13:52.272Z [WARN ] [scheduler] [tid-22528] Stale cache entry detected for key 88829
+2026-03-25T08:13:52.558Z [INFO ] [db-proxy] [tid-65591] Metrics flushed to aggregator
+2026-03-25T08:13:54.004Z [DEBUG] [scheduler] [tid-13885] Token validation: claims=85814 exp=8133
+2026-03-25T08:13:58.786Z [INFO ] [payment-service] [tid-16843] Batch job completed: 48133 records processed
+2026-03-25T08:13:59.979Z [INFO ] [api-gateway] [tid-91378] Service started on port 85847
+2026-03-25T08:14:03.445Z [DEBUG] [user-service] [tid-29847] Entering handler for /api/v2/users
+2026-03-25T08:14:06.024Z [ERROR] [db-proxy] [tid-38871] DNS resolution failed for 78669
+2026-03-25T08:14:11.010Z [WARN ] [notification-service] [tid-30314] Stale cache entry detected for key 63790
+2026-03-25T08:14:12.737Z [DEBUG] [api-gateway] [tid-44242] Retry attempt 81234 for upstream call
+2026-03-25T08:14:16.745Z [INFO ] [user-service] [tid-36590] TLS certificate valid for 55702 more days
+2026-03-25T08:14:21.205Z [DEBUG] [payment-service] [tid-96110] Parsed request body: 9232 bytes
+2026-03-25T08:14:24.626Z [INFO ] [db-proxy] [tid-31872] Configuration reloaded
+2026-03-25T08:14:27.247Z [WARN ] [db-proxy] [tid-16350] Connection pool nearing capacity: 50121/100
+2026-03-25T08:14:27.709Z [DEBUG] [notification-service] [tid-49876] Connection pool stats: active=20396 idle=1269
+2026-03-25T08:14:30.944Z [ERROR] [notification-service] [tid-87967] Null pointer exception in UserController.getProfile
+2026-03-25T08:14:35.891Z [DEBUG] [db-proxy] [tid-17780] Retry attempt 53781 for upstream call
+2026-03-25T08:14:36.296Z [INFO ] [payment-service] [tid-27109] User 60219 logged in successfully
+2026-03-25T08:14:36.890Z [WARN ] [db-proxy] [tid-96325] Connection pool nearing capacity: 26321/100
+2026-03-25T08:14:37.018Z [WARN ] [scheduler] [tid-51384] Deprecated API version called by client 13663
+2026-03-25T08:14:37.862Z [DEBUG] [notification-service] [tid-80137] Query execution time: 68519ms
+2026-03-25T08:14:40.259Z [DEBUG] [cache-layer] [tid-95868] Connection pool stats: active=9472 idle=7643
+2026-03-25T08:14:40.813Z [ERROR] [db-proxy] [tid-36051] Upstream service returned 503: 747
+2026-03-25T08:14:41.514Z [DEBUG] [api-gateway] [tid-69266] Connection pool stats: active=36568 idle=60194
+2026-03-25T08:14:46.349Z [INFO ] [payment-service] [tid-18134] Metrics flushed to aggregator
+2026-03-25T08:14:46.757Z [INFO ] [payment-service] [tid-71736] Cache hit for key session_50941
+2026-03-25T08:14:50.474Z [ERROR] [api-gateway] [tid-44839] Failed to connect to database: connection refused
+2026-03-25T08:14:51.803Z [WARN ] [payment-service] [tid-47596] Rate limit threshold approaching for tenant 9039
+2026-03-25T08:14:54.830Z [WARN ] [cache-layer] [tid-86155] Deprecated API version called by client 54208
+2026-03-25T08:14:56.739Z [WARN ] [api-gateway] [tid-58185] Connection pool nearing capacity: 98037/100
+2026-03-25T08:15:00.897Z [WARN ] [api-gateway] [tid-44578] Connection pool nearing capacity: 1317/100
+2026-03-25T08:15:04.457Z [DEBUG] [auth-service] [tid-21734] Token validation: claims=30575 exp=67788
+2026-03-25T08:15:05.914Z [DEBUG] [auth-service] [tid-32213] Entering handler for /api/v2/users
+2026-03-25T08:15:06.784Z [DEBUG] [user-service] [tid-42688] Entering handler for /api/v2/users
+2026-03-25T08:15:09.170Z [WARN ] [api-gateway] [tid-72073] Request timeout approaching: 51925ms elapsed
+2026-03-25T08:15:10.190Z [DEBUG] [scheduler] [tid-94660] Deserialized payload in 20100us
+2026-03-25T08:15:13.124Z [WARN ] [scheduler] [tid-87648] Request timeout approaching: 27008ms elapsed
+2026-03-25T08:15:15.483Z [INFO ] [api-gateway] [tid-39602] Batch job completed: 43095 records processed
+2026-03-25T08:15:19.709Z [INFO ] [api-gateway] [tid-48649] Connection established to downstream service
+2026-03-25T08:15:23.961Z [WARN ] [api-gateway] [tid-34159] Request timeout approaching: 17892ms elapsed
+2026-03-25T08:15:24.953Z [INFO ] [scheduler] [tid-22189] Metrics flushed to aggregator
+2026-03-25T08:15:29.242Z [DEBUG] [notification-service] [tid-29782] Parsed request body: 56511 bytes
+2026-03-25T08:15:31.490Z [DEBUG] [payment-service] [tid-31893] Query execution time: 5290ms
+2026-03-25T08:15:31.958Z [INFO ] [payment-service] [tid-46739] Health check passed
+2026-03-25T08:15:34.703Z [DEBUG] [notification-service] [tid-54748] Query execution time: 417ms
+2026-03-25T08:15:34.719Z [WARN ] [auth-service] [tid-56997] Stale cache entry detected for key 97923
+2026-03-25T08:15:35.289Z [WARN ] [notification-service] [tid-63220] Disk usage at 92166% on volume /data
+2026-03-25T08:15:37.473Z [INFO ] [cache-layer] [tid-54044] Connection established to downstream service
+2026-03-25T08:15:42.214Z [DEBUG] [payment-service] [tid-32861] Token validation: claims=24560 exp=65070
+2026-03-25T08:15:44.503Z [DEBUG] [cache-layer] [tid-76075] Deserialized payload in 67029us
+2026-03-25T08:15:49.167Z [WARN ] [cache-layer] [tid-30554] Retry budget exhausted, circuit breaker open
+2026-03-25T08:15:53.524Z [WARN ] [auth-service] [tid-22654] Request timeout approaching: 69644ms elapsed
+2026-03-25T08:15:54.955Z [DEBUG] [scheduler] [tid-64111] Query execution time: 24338ms
+2026-03-25T08:15:57.330Z [WARN ] [notification-service] [tid-98817] Deprecated API version called by client 21750
+2026-03-25T08:15:58.853Z [ERROR] [scheduler] [tid-14530] DNS resolution failed for 43859
+2026-03-25T08:16:01.746Z [ERROR] [notification-service] [tid-32396] Authentication token expired for user 44958
+2026-03-25T08:16:03.412Z [INFO ] [api-gateway] [tid-40998] Health check passed
+2026-03-25T08:16:05.597Z [INFO ] [user-service] [tid-52137] Cache hit for key session_2547
+2026-03-25T08:16:10.357Z [INFO ] [user-service] [tid-53567] TLS certificate valid for 27026 more days
+2026-03-25T08:16:15.007Z [INFO ] [auth-service] [tid-53330] Cache hit for key session_42811
+2026-03-25T08:16:15.901Z [DEBUG] [api-gateway] [tid-17556] Retry attempt 75642 for upstream call
+2026-03-25T08:16:20.892Z [ERROR] [db-proxy] [tid-75343] Failed to serialize response: invalid UTF-8 at byte 96830
+2026-03-25T08:16:22.813Z [INFO ] [user-service] [tid-64905] Request processed successfully
+2026-03-25T08:16:26.296Z [INFO ] [scheduler] [tid-70282] Service started on port 29244
+2026-03-25T08:16:29.511Z [INFO ] [notification-service] [tid-24563] Health check passed
+2026-03-25T08:16:31.489Z [WARN ] [api-gateway] [tid-12799] Disk usage at 24506% on volume /data
+2026-03-25T08:16:31.896Z [DEBUG] [api-gateway] [tid-89313] Deserialized payload in 45421us
+2026-03-25T08:16:33.817Z [DEBUG] [notification-service] [tid-15441] Query execution time: 24525ms
+2026-03-25T08:16:34.842Z [INFO ] [user-service] [tid-78101] TLS certificate valid for 66305 more days
+2026-03-25T08:16:39.623Z [INFO ] [notification-service] [tid-65328] Health check passed
+2026-03-25T08:16:44.159Z [DEBUG] [db-proxy] [tid-54401] Connection pool stats: active=62530 idle=86997
+2026-03-25T08:16:46.225Z [FATAL] [auth-service] [tid-35129] Panic: index out of bounds [85027] with length 85180
+2026-03-25T08:16:49.820Z [INFO ] [db-proxy] [tid-25681] Connection established to downstream service
+2026-03-25T08:16:51.978Z [INFO ] [scheduler] [tid-54505] Metrics flushed to aggregator
+2026-03-25T08:16:56.388Z [INFO ] [db-proxy] [tid-96117] TLS certificate valid for 21240 more days
+2026-03-25T08:16:58.850Z [DEBUG] [payment-service] [tid-43382] Retry attempt 84357 for upstream call
+2026-03-25T08:17:02.209Z [INFO ] [db-proxy] [tid-68724] Connection established to downstream service
+2026-03-25T08:17:05.580Z [INFO ] [db-proxy] [tid-21496] Connection established to downstream service
+2026-03-25T08:17:10.383Z [ERROR] [notification-service] [tid-81740] Null pointer exception in UserController.getProfile
+2026-03-25T08:17:11.951Z [DEBUG] [user-service] [tid-81784] Parsed request body: 52751 bytes
+2026-03-25T08:17:15.926Z [INFO ] [cache-layer] [tid-78755] Connection established to downstream service
+2026-03-25T08:17:19.977Z [DEBUG] [db-proxy] [tid-65158] Entering handler for /api/v2/users
+2026-03-25T08:17:22.352Z [DEBUG] [db-proxy] [tid-71756] Route matched: GET /api/v1/orders/47865
+2026-03-25T08:17:24.728Z [INFO ] [cache-layer] [tid-43205] Request processed successfully
+2026-03-25T08:17:27.010Z [INFO ] [db-proxy] [tid-80823] Request processed successfully
+2026-03-25T08:17:28.465Z [DEBUG] [cache-layer] [tid-96987] Token validation: claims=16474 exp=7667
+2026-03-25T08:17:32.830Z [INFO ] [scheduler] [tid-78773] Metrics flushed to aggregator
+2026-03-25T08:17:36.799Z [DEBUG] [api-gateway] [tid-56913] Token validation: claims=53086 exp=94061
+2026-03-25T08:17:40.199Z [INFO ] [user-service] [tid-38102] TLS certificate valid for 58548 more days
+2026-03-25T08:17:42.723Z [INFO ] [payment-service] [tid-90438] Request processed successfully
+2026-03-25T08:17:43.383Z [WARN ] [db-proxy] [tid-46812] Request timeout approaching: 76729ms elapsed
+2026-03-25T08:17:43.820Z [WARN ] [user-service] [tid-55223] Retry budget exhausted, circuit breaker open
+2026-03-25T08:17:46.543Z [ERROR] [payment-service] [tid-82190] Upstream service returned 503: 78855
+2026-03-25T08:17:46.822Z [ERROR] [payment-service] [tid-36540] Out of memory: heap allocation failed (10877 bytes requested)
+2026-03-25T08:17:47.969Z [INFO ] [auth-service] [tid-35161] Configuration reloaded
+2026-03-25T08:17:49.906Z [INFO ] [notification-service] [tid-84197] Configuration reloaded
+2026-03-25T08:17:49.928Z [ERROR] [db-proxy] [tid-14997] Failed to connect to database: connection refused
+2026-03-25T08:17:51.092Z [INFO ] [notification-service] [tid-28701] User 50182 logged in successfully
+2026-03-25T08:17:51.518Z [ERROR] [api-gateway] [tid-99015] Transaction rollback: deadlock detected
+2026-03-25T08:17:51.537Z [INFO ] [auth-service] [tid-77908] Connection established to downstream service
+2026-03-25T08:17:54.577Z [DEBUG] [notification-service] [tid-55467] Parsed request body: 10930 bytes
+2026-03-25T08:17:56.200Z [INFO ] [user-service] [tid-22673] Connection established to downstream service
+2026-03-25T08:17:57.401Z [WARN ] [cache-layer] [tid-25721] Stale cache entry detected for key 93456
+2026-03-25T08:17:58.076Z [WARN ] [cache-layer] [tid-66496] Disk usage at 27800% on volume /data
+2026-03-25T08:18:02.010Z [DEBUG] [cache-layer] [tid-90951] Deserialized payload in 78394us
+2026-03-25T08:18:05.236Z [INFO ] [payment-service] [tid-25912] User 10382 logged in successfully
+2026-03-25T08:18:08.218Z [INFO ] [user-service] [tid-57936] Service started on port 93197
+2026-03-25T08:18:10.176Z [DEBUG] [cache-layer] [tid-30507] Route matched: GET /api/v1/orders/88070
+2026-03-25T08:18:13.174Z [INFO ] [db-proxy] [tid-81131] TLS certificate valid for 14587 more days
+2026-03-25T08:18:17.778Z [INFO ] [cache-layer] [tid-14414] Connection established to downstream service
+2026-03-25T08:18:19.237Z [INFO ] [payment-service] [tid-93099] User 30573 logged in successfully
+2026-03-25T08:18:22.260Z [INFO ] [notification-service] [tid-98032] Connection established to downstream service
+2026-03-25T08:18:24.429Z [INFO ] [cache-layer] [tid-52912] Health check passed
+2026-03-25T08:18:25.756Z [WARN ] [user-service] [tid-98984] Rate limit threshold approaching for tenant 28500
+2026-03-25T08:18:28.584Z [INFO ] [api-gateway] [tid-11124] TLS certificate valid for 57517 more days
+2026-03-25T08:18:32.435Z [DEBUG] [db-proxy] [tid-40312] Retry attempt 7536 for upstream call
+2026-03-25T08:18:32.570Z [WARN ] [user-service] [tid-57813] Disk usage at 57744% on volume /data
+2026-03-25T08:18:37.523Z [INFO ] [cache-layer] [tid-52459] Cache hit for key session_39302
+2026-03-25T08:18:40.255Z [DEBUG] [payment-service] [tid-27774] Route matched: GET /api/v1/orders/70696
+2026-03-25T08:18:44.969Z [INFO ] [payment-service] [tid-99531] Batch job completed: 91044 records processed
+2026-03-25T08:18:45.694Z [WARN ] [user-service] [tid-77542] Disk usage at 66243% on volume /data
+2026-03-25T08:18:47.297Z [ERROR] [cache-layer] [tid-77986] Upstream service returned 503: 81588
+2026-03-25T08:18:50.638Z [ERROR] [user-service] [tid-72777] DNS resolution failed for 82667
+2026-03-25T08:18:53.051Z [DEBUG] [user-service] [tid-65066] Deserialized payload in 97693us
+2026-03-25T08:18:55.120Z [ERROR] [api-gateway] [tid-75879] Out of memory: heap allocation failed (80896 bytes requested)
+2026-03-25T08:18:56.577Z [DEBUG] [user-service] [tid-46591] Connection pool stats: active=73783 idle=91296
+2026-03-25T08:18:58.250Z [INFO ] [auth-service] [tid-96298] Configuration reloaded
+2026-03-25T08:18:58.719Z [DEBUG] [cache-layer] [tid-11777] Query execution time: 5643ms
+2026-03-25T08:19:01.420Z [INFO ] [scheduler] [tid-42332] Health check passed
+2026-03-25T08:19:03.150Z [DEBUG] [auth-service] [tid-31122] Deserialized payload in 97098us
+2026-03-25T08:19:06.768Z [INFO ] [db-proxy] [tid-83264] Cache hit for key session_18131
+2026-03-25T08:19:06.874Z [INFO ] [api-gateway] [tid-13716] Service started on port 97251
+2026-03-25T08:19:10.283Z [DEBUG] [notification-service] [tid-23238] Query execution time: 71309ms
+2026-03-25T08:19:11.857Z [INFO ] [user-service] [tid-93966] Service started on port 19463
+2026-03-25T08:19:15.905Z [WARN ] [notification-service] [tid-36179] Disk usage at 86375% on volume /data
+2026-03-25T08:19:20.759Z [DEBUG] [cache-layer] [tid-73586] Query execution time: 73771ms
+2026-03-25T08:19:24.648Z [WARN ] [auth-service] [tid-44043] Connection pool nearing capacity: 27775/100
+2026-03-25T08:19:28.734Z [INFO ] [scheduler] [tid-27232] Metrics flushed to aggregator
+2026-03-25T08:19:30.021Z [INFO ] [notification-service] [tid-96225] Connection established to downstream service

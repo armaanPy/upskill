@@ -1,0 +1,15 @@
+2026-03-25T08:16:12.795Z [WARN] [notification-service] [tid-33420] Rate limit threshold approaching for tenant 32857
+2026-03-25T08:16:17.155Z [INFO] [auth-service] [tid-25790] Connection established to downstream service
+2026-03-25T08:16:20.455Z [DEBUG] [auth-service] [tid-15695] Deserialized payload in 77624us
+2026-03-25T08:16:23.938Z [INFO] [user-service] [tid-77840] Configuration reloaded
+2026-03-25T08:16:28.684Z [INFO] [user-service] [tid-10286] Batch job completed: 96214 records processed
+2026-03-25T08:16:31.138Z [DEBUG] [user-service] [tid-59698] Entering handler for /api/v2/users
+2026-03-25T08:16:31.949Z [INFO] [auth-service] [tid-32237] Request processed successfully
+2026-03-25T08:16:33.997Z [FATAL] [auth-service] [tid-69405] Segmentation fault in native module
+2026-03-25T08:16:37.353Z [DEBUG] [auth-service] [tid-14967] Token validation: claims=86235 exp=5154
+2026-03-25T08:16:40.424Z [ERROR] [cache-layer] [tid-89392] Failed to serialize response: invalid UTF-8 at byte 54763
+2026-03-25T08:16:44.762Z [DEBUG] [payment-service] [tid-35194] Retry attempt 75705 for upstream call
+2026-03-25T08:16:46.113Z [WARN] [payment-service] [tid-83288] Stale cache entry detected for key 28165
+2026-03-25T08:16:49.284Z [DEBUG] [user-service] [tid-41908] Parsed request body: 4509 bytes
+2026-03-25T08:16:53.826Z [ERROR] [notification-service] [tid-93620] Failed to connect to database: connection refused
+2026-03-25T08:16:54.922Z [ERROR] [cache-layer] [tid-27554] DNS resolution failed for 62536

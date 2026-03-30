@@ -1,0 +1,9 @@
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: web-app-pdb
+spec:
+  minAvailable: 2          # at least 2 pods must stay running
+  selector:
+    matchLabels:
+      app: web-app         # applies to pods with this label

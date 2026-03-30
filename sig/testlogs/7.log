@@ -1,0 +1,45 @@
+2026-03-26T03:06:05.106Z [DEBUG] [search-engine] [tid-49114] Retry attempt 83155 for upstream call
+2026-03-26T03:06:06.965Z [DEBUG] [search-engine] [tid-23743] GC pause: 51091ms
+2026-03-26T03:06:08.543Z [DEBUG] [auth-service] [tid-10689] Connection pool stats: active=56154 idle=86821
+2026-03-26T03:06:09.224Z [WARN ] [cache-layer] [tid-59180] Disk usage at 66958% on volume /data
+2026-03-26T03:06:13.919Z [WARN ] [notification-service] [tid-61655] Connection pool nearing capacity: 96449/100
+2026-03-26T03:06:15.291Z [DEBUG] [cache-layer] [tid-58864] Deserialized payload in 95283us
+2026-03-26T03:06:17.175Z [WARN ] [queue-worker] [tid-54697] Disk usage at 57792% on volume /data
+2026-03-26T03:06:18.015Z [WARN ] [queue-worker] [tid-27250] Retry budget exhausted, circuit breaker open
+2026-03-26T03:06:20.164Z [DEBUG] [payment-service] [tid-24176] Heap snapshot: 19549 objects tracked
+2026-03-26T03:06:21.991Z [DEBUG] [cdn-edge] [tid-14651] Token validation: claims=58650 exp=21136
+2026-03-26T03:06:26.433Z [WARN ] [payment-service] [tid-88295] Stale cache entry detected for key 39517
+2026-03-26T03:06:28.652Z [WARN ] [api-gateway] [tid-16911] Lease expiry in 92823s for partition 63963
+2026-03-26T03:06:30.835Z [ERROR] [auth-service] [tid-90497] Upstream service returned 503: 51419
+2026-03-26T03:06:35.373Z [INFO ] [payment-service] [tid-38356] Metrics flushed to aggregator
+2026-03-26T03:06:37.925Z [WARN ] [cache-layer] [tid-88810] Connection pool nearing capacity: 36605/100
+2026-03-26T03:06:41.054Z [DEBUG] [auth-service] [tid-77904] Connection pool stats: active=10329 idle=79017
+2026-03-26T03:06:45.809Z [WARN ] [cdn-edge] [tid-44533] Lease expiry in 61313s for partition 88104
+2026-03-26T03:06:50.400Z [INFO ] [db-proxy] [tid-29776] Configuration reloaded
+2026-03-26T03:06:51.976Z [INFO ] [cdn-edge] [tid-12906] Worker 7303 picked up job from queue
+2026-03-26T03:06:56.153Z [INFO ] [queue-worker] [tid-49685] Configuration reloaded
+2026-03-26T03:06:57.238Z [WARN ] [api-gateway] [tid-98953] Stale cache entry detected for key 51114
+2026-03-26T03:07:02.142Z [DEBUG] [scheduler] [tid-64054] GC pause: 23248ms
+2026-03-26T03:07:03.566Z [INFO ] [payment-service] [tid-47793] Batch job completed: 49530 records processed
+2026-03-26T03:07:07.711Z [ERROR] [search-engine] [tid-41866] Authentication token expired for user 49358
+2026-03-26T03:07:11.759Z [WARN ] [user-service] [tid-65802] Request timeout approaching: 65470ms elapsed
+2026-03-26T03:07:15.107Z [INFO ] [metrics-collector] [tid-97200] Cache hit for key session_72902
+2026-03-26T03:07:19.153Z [WARN ] [db-proxy] [tid-54160] Rate limit threshold approaching for tenant 63749
+2026-03-26T03:07:24.005Z [ERROR] [auth-service] [tid-21480] Socket hang up after 97197ms waiting for response
+2026-03-26T03:07:26.518Z [DEBUG] [search-engine] [tid-92169] Retry attempt 25769 for upstream call
+2026-03-26T03:07:30.713Z [INFO ] [api-gateway] [tid-29019] Metrics flushed to aggregator
+2026-03-26T03:07:34.525Z [INFO ] [queue-worker] [tid-20582] Metrics flushed to aggregator
+2026-03-26T03:07:39.444Z [INFO ] [scheduler] [tid-33472] Cache hit for key session_19722
+2026-03-26T03:07:41.087Z [INFO ] [queue-worker] [tid-53247] Graceful shutdown initiated
+2026-03-26T03:07:41.543Z [INFO ] [metrics-collector] [tid-56915] Configuration reloaded
+2026-03-26T03:07:44.185Z [INFO ] [search-engine] [tid-56487] User 73644 logged in successfully
+2026-03-26T03:07:45.592Z [INFO ] [queue-worker] [tid-99547] Batch job completed: 72889 records processed
+2026-03-26T03:07:50.114Z [WARN ] [queue-worker] [tid-92236] Connection pool nearing capacity: 4335/100
+2026-03-26T03:07:50.450Z [INFO ] [cdn-edge] [tid-21713] Batch job completed: 18779 records processed
+2026-03-26T03:07:55.274Z [WARN ] [notification-service] [tid-61628] Request timeout approaching: 37785ms elapsed
+2026-03-26T03:07:55.298Z [INFO ] [db-proxy] [tid-25134] Connection established to downstream service
+2026-03-26T03:07:59.761Z [DEBUG] [cdn-edge] [tid-38356] Route matched: GET /api/v1/orders/1507
+2026-03-26T03:08:00.642Z [ERROR] [metrics-collector] [tid-57455] Out of memory: heap allocation failed (19589 bytes requested)
+2026-03-26T03:08:02.410Z [DEBUG] [notification-service] [tid-19251] Retry attempt 68550 for upstream call
+2026-03-26T03:08:04.320Z [ERROR] [db-proxy] [tid-41482] Failed to connect to database: connection refused
+2026-03-26T03:08:06.681Z [DEBUG] [cache-layer] [tid-83441] Query execution time: 65059ms

@@ -1,0 +1,32 @@
+2026-03-27 08:31:10 INFO Connected to market data feed
+2026-03-27 08:31:12 ERROR Order gateway timeout
+2026-03-27 08:31:13 WARN Sequence gap detected
+2026-03-27 08:31:14 ERROR Order gateway timeout
+2026-03-27 08:31:15 INFO Reconnecting to order gateway
+2026-03-27 08:31:16 INFO Order gateway reconnected
+2026-03-27 08:31:17 WARN Latency spike detected: 145ms
+2026-03-27 08:31:18 INFO Processing queued orders
+2026-03-27 08:31:19 INFO Order 1001 executed at 1234.50
+2026-03-27 08:31:20 INFO Order 1002 executed at 1234.55
+2026-03-27 08:31:21 WARN Market volatility increased
+2026-03-27 08:31:22 ERROR Connection lost to market data feed
+2026-03-27 08:31:23 INFO Attempting reconnection
+2026-03-27 08:31:24 INFO Reconnected to market data feed
+2026-03-27 08:31:25 INFO Order 1003 executed at 1234.60
+2026-03-27 08:31:26 WARN Sequence gap detected
+2026-03-27 08:31:27 INFO Synchronizing order book
+2026-03-27 08:31:28 INFO Order 1004 executed at 1234.65
+2026-03-27 08:31:29 ERROR Order gateway timeout
+2026-03-27 08:31:30 INFO Reconnecting to order gateway
+2026-03-27 08:31:31 INFO Order gateway reconnected
+2026-03-27 08:31:32 INFO Order 1005 executed at 1234.70
+2026-03-27 08:31:33 WARN Latency spike detected: 123ms
+2026-03-27 08:31:34 INFO Order 1006 executed at 1234.75
+2026-03-27 08:31:35 INFO Order 1007 executed at 1234.80
+2026-03-27 08:31:36 WARN Market data feed lag detected
+2026-03-27 08:31:37 INFO Order 1008 executed at 1234.85
+2026-03-27 08:31:38 INFO Order 1009 executed at 1234.90
+2026-03-27 08:31:39 WARN Sequence gap detected
+2026-03-27 08:31:40 INFO Synchronizing order book
+2026-03-27 08:31:41 INFO Order 1010 executed at 1234.95
+2026-03-27 08:36:10 INFO Connected to market data feed
